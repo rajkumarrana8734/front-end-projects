@@ -123,7 +123,9 @@ h2 {
 
 @keyframes hero {
   0%   { color:red; }
+  30%  {color:yellow }
   50%  { color:white; }
+  80%{color:aqua}
   100% { color:red; }      
 }
 .role {
