@@ -7,8 +7,46 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <main class="card">
+    <h1>QR Code Generator</h1>
+    <p class="sub">add any link or text to generate a QR code</p>
+
+    <label for="text">Text Or URL</label>
+    <input type="text" id="text" placeholder="https://example.com">
+
+    <div class="row">
+      <div>
+        <label for="size">Size</label>
+        <select id="size">
+          <option value="160">Small</option>
+          <option value="220" selected>Medium</option>
+          <option value="280">Large</option>
+        </select>
+      </div>
+      <div>
+        <label for="fg">Color</label>
+        <input type="color" id="fg" value="#000000">
+      </div>
+      <div>
+        <label for="bg">Background</label>
+        <input type="color" id="bg" value="#ffffff">
+      </div>
+    </div>
+
+    <div class="error" id="error"></div>
+
+    <div class="btns">
+      <button class="primary" id="generate">Generate</button>
+      <button class="ghost" id="clear">Clear</button>
+    </div>
+
+    <div class="output">
+      <div id="qr" hidden></div>
+      <div class="hint" id="hint" hidden>Right-click (or long-press) the QR code to save it.</div>
+    </div>
+  </main>
 
     <script src="script.js"></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 </body>
 </html>
