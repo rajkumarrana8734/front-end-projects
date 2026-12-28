@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherX - Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-card">
+
+        <h1>WeatherX</h1>
+        <p class="subtitle">Live Weather Forecast</p>
+
+        <form id="searchForm">
+            <input type="text" id="cityInput"
+                placeholder="Enter city name" required>
+            <button type="submit">Search</button>
+        </form>
+
+        <p id="message" role="status"></p>
+
+        <div class="weather-info" id="weatherInfo" hidden>
+
+            <h2 id="cityName"></h2>
+
+            <img id="weatherIcon" src="" alt="Weather">
+
+            <h3 id="temperature"></h3>
+            <p id="description"></p>
+
+            <div class="details">
+
+                <div class="detail-box">
+                    <span>💧 Humidity</span>
+                    <h4 id="humidity"></h4>
+                </div>
+
+                <div class="detail-box">
+                    <span>💨 Wind Speed</span>
+                    <h4 id="wind"></h4>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌡️ Feels Like</span>
+                    <h4 id="feelsLike"></h4>
+                </div>
+
+                <div class="detail-box">
+                    <span>👁️ Visibility</span>
+                    <h4 id="visibility"></h4>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+   
